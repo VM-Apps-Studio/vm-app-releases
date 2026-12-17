@@ -1,1 +1,8 @@
-{}
+{
+  "vm-file-explorer": {
+    "versionCode": 83,
+    "versionName": "2.32.3",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.32.3/vm-file-explorer-v2.32.3.apk",
+    "notes": "Update VM-File-Explorer: build.gradle.kts, AppUpdateDialog.kt"
+  }
+}
