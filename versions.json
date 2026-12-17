@@ -1,8 +1,8 @@
 {
   "vm-file-explorer": {
-    "versionCode": 93,
-    "versionName": "2.40.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.40.0/vm-file-explorer-v2.40.0.apk",
-    "notes": "Update VM-File-Explorer: 5 files (build.gradle.kts, FileItemCard.kt, SmartTitleText.kt, +2 more)"
+    "versionCode": 96,
+    "versionName": "2.41.2",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.41.2/vm-file-explorer-v2.41.2.apk",
+    "notes": "Update VM-File-Explorer: build.gradle.kts, ExplorerScreen.kt"
   }
 }
