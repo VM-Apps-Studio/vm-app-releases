@@ -4,5 +4,13 @@
     "versionName": "2.56.0",
     "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.56.0/vm-file-explorer-v2.56.0.apk",
     "notes": "Update VM-File-Explorer: build.gradle.kts, VmDropdownMenu.kt"
+  },
+  "VM-Command-Keyboard": {
+    "appKey": "VM-Command-Keyboard",
+    "versionCode": 15,
+    "versionName": "1.0.14",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VM-Command-Keyboard-v1.0.14/VM-Command-Keyboard-v1.0.14.apk",
+    "releaseUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/tag/VM-Command-Keyboard-v1.0.14",
+    "updatedAt": "2026-12-18T14:17:12Z"
   }
 }
