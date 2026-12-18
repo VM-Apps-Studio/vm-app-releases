@@ -12,5 +12,12 @@
     "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VM-Command-Keyboard-v1.0.14/VM-Command-Keyboard-v1.0.14.apk",
     "releaseUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/tag/VM-Command-Keyboard-v1.0.14",
     "updatedAt": "2026-12-18T14:17:12Z"
+  },
+  "VMDocSpace": {
+    "versionCode": 1,
+    "versionName": "1.0",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v1.0/VMDocSpace-v1.0.apk",
+    "notes": "Bug fixes and improvements",
+    "updatedAt": "2026-12-18T14:41:41Z"
   }
 }
