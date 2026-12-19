@@ -28,9 +28,9 @@
     "updatedAt": "2026-12-19T09:44:29Z"
   },
   "vm-sound-booster": {
-    "versionCode": 7,
-    "versionName": "1.0.7",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-sound-booster-v1.0.7/vm-sound-booster-v1.0.7.apk",
+    "versionCode": 11,
+    "versionName": "1.0.11",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-sound-booster-v1.0.11/vm-sound-booster-v1.0.11.apk",
     "releaseNotes": "Bug fixes and improvements."
   }
 }
