@@ -26,5 +26,11 @@
     "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-smart-notes-v1.1.0-b7/vm-smart-notes-v1.1.0-b7.apk",
     "releaseNotes": "Bug fixes and improvements",
     "updatedAt": "2026-12-19T09:44:29Z"
+  },
+  "vm-sound-booster": {
+    "versionCode": 7,
+    "versionName": "1.0.7",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-sound-booster-v1.0.7/vm-sound-booster-v1.0.7.apk",
+    "releaseNotes": "Bug fixes and improvements."
   }
 }
