@@ -1,9 +1,9 @@
 {
   "vm-file-explorer": {
-    "versionCode": 118,
-    "versionName": "2.58.1",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.58.1/vm-file-explorer-v2.58.1.apk",
-    "notes": "Update VM-File-Explorer: build.gradle.kts, VmNavHost.kt"
+    "versionCode": 120,
+    "versionName": "2.59.1",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.59.1/vm-file-explorer-v2.59.1.apk",
+    "notes": "Update VM-File-Explorer: build.gradle.kts, ExplorerScreen.kt"
   },
   "VM-Command-Keyboard": {
     "appKey": "VM-Command-Keyboard",
