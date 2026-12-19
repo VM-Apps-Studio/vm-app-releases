@@ -21,10 +21,10 @@
     "updatedAt": "2026-12-18T14:41:41Z"
   },
   "vm-smart-notes": {
-    "versionCode": 3,
+    "versionCode": 4,
     "versionName": "1.0.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-smart-notes-v1.0.0-b3/vm-smart-notes-v1.0.0-b3.apk",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-smart-notes-v1.0.0-b4/vm-smart-notes-v1.0.0-b4.apk",
     "releaseNotes": "Bug fixes and improvements",
-    "updatedAt": "2026-12-19T07:28:27Z"
+    "updatedAt": "2026-12-19T07:47:27Z"
   }
 }
