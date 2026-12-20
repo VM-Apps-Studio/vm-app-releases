@@ -1,9 +1,9 @@
 {
   "vm-file-explorer": {
-    "versionCode": 128,
-    "versionName": "2.65.2",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.65.2/vm-file-explorer-v2.65.2.apk",
-    "notes": "Update VM-File-Explorer: build.gradle.kts, MediaStoreQueryHelper.kt, VmDocumentsProvider.kt"
+    "versionCode": 129,
+    "versionName": "2.66.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.66.0/vm-file-explorer-v2.66.0.apk",
+    "notes": "Update VM-File-Explorer: 6 files (build.gradle.kts, FileItemCard.kt, MediaStoreQueryHelper.kt, +3 more)"
   },
   "VM-Command-Keyboard": {
     "appKey": "VM-Command-Keyboard",
