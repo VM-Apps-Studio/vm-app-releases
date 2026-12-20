@@ -32,5 +32,11 @@
     "versionName": "1.0.13",
     "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-sound-booster-v1.0.13/vm-sound-booster-v1.0.13.apk",
     "releaseNotes": "Bug fixes and improvements."
+  },
+  "vm-doc-scanner": {
+    "versionCode": 51,
+    "versionName": "4.9.2",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-doc-scanner-v4.9.2/vm-doc-scanner-v4.9.2.apk",
+    "notes": "Update VM-Doc-Scanner: build.gradle.kts, HomeScreen.kt"
   }
 }
