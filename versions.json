@@ -40,9 +40,9 @@
     "notes": "Update VM-Doc-Scanner: 14 files (build.gradle.kts, I18n.kt, UiEngine.kt, +11 more)"
   },
   "VM-Doc-Scanner": {
-    "versionCode": 56,
-    "versionName": "4.9.7",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VM-Doc-Scanner-v4.9.7/VM-Doc-Scanner-v4.9.7.apk",
-    "notes": "Update VM-Doc-Scanner: build.gradle.kts, UiEngine.kt, LibraryScreen.kt"
+    "versionCode": 57,
+    "versionName": "4.9.8",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VM-Doc-Scanner-v4.9.8/VM-Doc-Scanner-v4.9.8.apk",
+    "notes": "Update VM-Doc-Scanner: build.gradle.kts, I18n.kt, SettingsScreen.kt"
   }
 }
