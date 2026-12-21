@@ -46,11 +46,11 @@
     "notes": "Update vm-doc-scanner: build.gradle.kts, UiEngine.kt, CornerEditorScreen.kt"
   },
   "vm-utilities": {
-    "versionCode": 3,
-    "versionName": "1.1.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v1.1.0/vm-utilities-v1.1.0.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v1.1.0/vm-utilities-v1.1.0.apk",
-    "releaseNotes": "VM Utilities v1.1.0: bug fixes, charging alarm reliability, and improvements.",
-    "updatedAt": "2026-12-21T13:51:48Z"
+    "versionCode": 7,
+    "versionName": "1.4.1",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v1.4.1/vm-utilities-v1.4.1.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v1.4.1/vm-utilities-v1.4.1.apk",
+    "releaseNotes": "VM Utilities v1.4.1: bug fixes, charging alarm reliability, and improvements.",
+    "updatedAt": "2026-12-21T14:44:51Z"
   }
 }
