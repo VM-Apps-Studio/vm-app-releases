@@ -52,5 +52,12 @@
     "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v2.5.1/vm-utilities-v2.5.1.apk",
     "releaseNotes": "VM Utilities v2.5.1: general improvements, polish, and bug fixes.",
     "updatedAt": "2026-12-22T09:07:11Z"
+  },
+  "vm-downloader": {
+    "versionCode": 8,
+    "versionName": "1.4.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v1.4.0/vm-downloader-v1.4.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v1.4.0/vm-downloader-v1.4.0.apk",
+    "releaseNotes": "Performance improvements and stability updates."
   }
 }
