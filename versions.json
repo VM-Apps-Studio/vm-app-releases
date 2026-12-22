@@ -46,11 +46,11 @@
     "notes": "Update vm-doc-scanner: build.gradle.kts, UiEngine.kt, CornerEditorScreen.kt"
   },
   "vm-utilities": {
-    "versionCode": 43,
-    "versionName": "1.9.10",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v1.9.10/vm-utilities-v1.9.10.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v1.9.10/vm-utilities-v1.9.10.apk",
-    "releaseNotes": "VM Utilities v1.9.10: general improvements, polish, and bug fixes.",
-    "updatedAt": "2026-12-22T05:04:29Z"
+    "versionCode": 48,
+    "versionName": "2.2.2",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v2.2.2/vm-utilities-v2.2.2.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v2.2.2/vm-utilities-v2.2.2.apk",
+    "releaseNotes": "VM Utilities v2.2.2: general improvements, polish, and bug fixes.",
+    "updatedAt": "2026-12-22T05:48:34Z"
   }
 }
