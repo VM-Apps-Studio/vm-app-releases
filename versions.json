@@ -59,5 +59,12 @@
     "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.3.2/vm-downloader-v3.3.2.apk",
     "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.3.2/vm-downloader-v3.3.2.apk",
     "releaseNotes": "Update vm-downloader: 5 files (build.gradle.kts, MainActivity.kt, SettingsScreen.kt, +2 more)"
+  },
+  "vm-stream": {
+    "versionCode": 3,
+    "versionName": "1.0.2",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v1.0.2/vm-stream-v1.0.2.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v1.0.2/vm-stream-v1.0.2.apk",
+    "releaseNotes": "Update vm-stream: 5 files (build.gradle.kts, MainViewModel.kt, SettingsScreen.kt, +2 more)"
   }
 }
