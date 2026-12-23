@@ -61,10 +61,10 @@
     "releaseNotes": "Update vm-downloader: 5 files (build.gradle.kts, MainActivity.kt, SettingsScreen.kt, +2 more)"
   },
   "vm-stream": {
-    "versionCode": 21,
-    "versionName": "1.9.2",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v1.9.2/vm-stream-v1.9.2.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v1.9.2/vm-stream-v1.9.2.apk",
-    "releaseNotes": "Update vm-stream: 6 files (build.gradle.kts, MainActivity.kt, ChannelSheet.kt, +3 more)"
+    "versionCode": 24,
+    "versionName": "2.2.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.2.0/vm-stream-v2.2.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.2.0/vm-stream-v2.2.0.apk",
+    "releaseNotes": "Update vm-stream: 12 files (build.gradle.kts, MainActivity.kt, Models.kt, +9 more)"
   }
 }
