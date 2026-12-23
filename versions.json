@@ -54,10 +54,10 @@
     "updatedAt": "2026-12-22T09:07:11Z"
   },
   "vm-downloader": {
-    "versionCode": 19,
-    "versionName": "2.3.1",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v2.3.1/vm-downloader-v2.3.1.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v2.3.1/vm-downloader-v2.3.1.apk",
+    "versionCode": 20,
+    "versionName": "2.4.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v2.4.0/vm-downloader-v2.4.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v2.4.0/vm-downloader-v2.4.0.apk",
     "releaseNotes": "Performance improvements and stability updates."
   }
 }
