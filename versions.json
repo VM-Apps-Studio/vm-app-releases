@@ -54,11 +54,11 @@
     "updatedAt": "2026-12-22T09:07:11Z"
   },
   "vm-downloader": {
-    "versionCode": 51,
-    "versionName": "3.6.2",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.6.2/vm-downloader-v3.6.2.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.6.2/vm-downloader-v3.6.2.apk",
-    "releaseNotes": "Update vm-downloader: build.gradle.kts, MediaPlayerDialog.kt"
+    "versionCode": 52,
+    "versionName": "3.7.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.7.0/vm-downloader-v3.7.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.7.0/vm-downloader-v3.7.0.apk",
+    "releaseNotes": "Update vm-downloader: 5 files (build.gradle.kts, MainActivity.kt, VmUpdateDialog.kt, +2 more)"
   },
   "vm-stream": {
     "versionCode": 63,
