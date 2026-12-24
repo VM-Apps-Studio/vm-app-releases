@@ -61,10 +61,10 @@
     "releaseNotes": "Update vm-downloader: build.gradle.kts, MediaPlayerDialog.kt"
   },
   "vm-stream": {
-    "versionCode": 52,
-    "versionName": "2.13.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.13.0/vm-stream-v2.13.0.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.13.0/vm-stream-v2.13.0.apk",
-    "releaseNotes": "Update vm-stream: 10 files (build.gradle.kts, AndroidManifest.xml, MainActivity.kt, +7 more)"
+    "versionCode": 54,
+    "versionName": "2.14.1",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.14.1/vm-stream-v2.14.1.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.14.1/vm-stream-v2.14.1.apk",
+    "releaseNotes": "Update vm-stream: build.gradle.kts, PlayerScreen.kt"
   }
 }
