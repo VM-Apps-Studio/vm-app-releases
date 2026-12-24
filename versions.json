@@ -54,11 +54,11 @@
     "updatedAt": "2026-12-22T09:07:11Z"
   },
   "vm-downloader": {
-    "versionCode": 44,
-    "versionName": "3.3.2",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.3.2/vm-downloader-v3.3.2.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.3.2/vm-downloader-v3.3.2.apk",
-    "releaseNotes": "Update vm-downloader: 5 files (build.gradle.kts, MainActivity.kt, SettingsScreen.kt, +2 more)"
+    "versionCode": 48,
+    "versionName": "3.5.2",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.5.2/vm-downloader-v3.5.2.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.5.2/vm-downloader-v3.5.2.apk",
+    "releaseNotes": "Update vm-downloader: build.gradle.kts, PlaylistSelectionDialog.kt"
   },
   "vm-stream": {
     "versionCode": 51,
