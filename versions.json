@@ -66,5 +66,11 @@
     "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.28.0/vm-stream-v2.28.0.apk",
     "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.28.0/vm-stream-v2.28.0.apk",
     "releaseNotes": "Update vm-stream: 6 files (build.gradle.kts, MainActivity.kt, NewPipeEngine.kt, +3 more)"
+  },
+  "vm-communication": {
+    "versionName": "1.2.3",
+    "versionCode": 10,
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-communication-v1.2.3/vm-communication-v1.2.3.apk",
+    "notes": "VM Communication v1.2.3 (Build 10)"
   }
 }
