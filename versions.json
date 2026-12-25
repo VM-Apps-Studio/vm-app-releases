@@ -54,11 +54,11 @@
     "updatedAt": "2026-12-25T00:34:00Z"
   },
   "vm-downloader": {
-    "versionCode": 52,
-    "versionName": "3.7.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.7.0/vm-downloader-v3.7.0.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.7.0/vm-downloader-v3.7.0.apk",
-    "releaseNotes": "Update vm-downloader: 5 files (build.gradle.kts, MainActivity.kt, VmUpdateDialog.kt, +2 more)"
+    "versionCode": 53,
+    "versionName": "3.8.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.8.0/vm-downloader-v3.8.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-downloader-v3.8.0/vm-downloader-v3.8.0.apk",
+    "releaseNotes": "Update vm-downloader: 6 files (build.gradle.kts, AndroidManifest.xml, MainActivity.kt, +3 more)"
   },
   "vm-stream": {
     "versionCode": 71,
