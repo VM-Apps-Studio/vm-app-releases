@@ -68,9 +68,9 @@
     "releaseNotes": "Update vm-stream: 6 files (build.gradle.kts, MainActivity.kt, NewPipeEngine.kt, +3 more)"
   },
   "vm-communication": {
-    "versionName": "1.2.24",
-    "versionCode": 31,
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-communication-v1.2.24/vm-communication-v1.2.24.apk",
-    "notes": "VM Communication v1.2.24 (Build 31)"
+    "versionName": "1.2.25",
+    "versionCode": 32,
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-communication-v1.2.25/vm-communication-v1.2.25.apk",
+    "notes": "VM Communication v1.2.25 (Build 32)"
   }
 }
