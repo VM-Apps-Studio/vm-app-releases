@@ -74,9 +74,9 @@
     "notes": "VM Communication v1.2.27 (Build 34)"
   },
   "vm-card-studio": {
-    "versionName": "0.13.0",
-    "versionCode": 21,
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-card-studio/releases/download/v0.13.0/vm-card-studio-v0.13.0-b21.apk",
-    "changelog": "Release v0.13.0 (build 21)"
+    "versionName": "0.14.3",
+    "versionCode": 25,
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-card-studio/releases/download/v0.14.3/vm-card-studio-v0.14.3-b25.apk",
+    "changelog": "Release v0.14.3 (build 25)"
   }
 }
