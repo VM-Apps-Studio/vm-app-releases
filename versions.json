@@ -61,11 +61,11 @@
     "releaseNotes": "Update vm-downloader: build-apk.yml, build.gradle.kts"
   },
   "vm-stream": {
-    "versionCode": 75,
-    "versionName": "2.32.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.32.0/vm-stream-v2.32.0.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.32.0/vm-stream-v2.32.0.apk",
-    "releaseNotes": "Update vm-stream: 8 files (build.gradle.kts, MainActivity.kt, SettingsPrefs.kt, +5 more)"
+    "versionCode": 77,
+    "versionName": "2.34.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.34.0/vm-stream-v2.34.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.34.0/vm-stream-v2.34.0.apk",
+    "releaseNotes": "Update vm-stream: build.gradle.kts, PlayerScreen.kt"
   },
   "vm-communication": {
     "versionName": "1.2.27",
