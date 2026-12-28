@@ -68,10 +68,10 @@
     "releaseNotes": "Update vm-stream: build.gradle.kts, StreamExtractor.kt, MainViewModel.kt"
   },
   "vm-communication": {
-    "versionName": "1.2.47",
-    "versionCode": 54,
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-communication-v1.2.47/vm-communication-v1.2.47.apk",
-    "notes": "VM Communication v1.2.47 (Build 54)"
+    "versionName": "1.2.48",
+    "versionCode": 55,
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-communication-v1.2.48/vm-communication-v1.2.48.apk",
+    "notes": "VM Communication v1.2.48 (Build 55)"
   },
   "vm-card-studio": {
     "versionName": "0.18.2",
