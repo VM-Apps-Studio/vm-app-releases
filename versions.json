@@ -61,11 +61,11 @@
     "releaseNotes": "Update vm-downloader: build-apk.yml, build.gradle.kts"
   },
   "vm-stream": {
-    "versionCode": 85,
-    "versionName": "2.41.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.41.0/vm-stream-v2.41.0.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.41.0/vm-stream-v2.41.0.apk",
-    "releaseNotes": "Update vm-stream: 4 files (build.gradle.kts, PlaybackService.kt, FloatingVideoMiniPlayer.kt, +1 more)"
+    "versionCode": 86,
+    "versionName": "2.42.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.42.0/vm-stream-v2.42.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.42.0/vm-stream-v2.42.0.apk",
+    "releaseNotes": "Update vm-stream: build.gradle.kts, PlaybackService.kt, PlayerScreen.kt"
   },
   "vm-communication": {
     "versionName": "1.2.48",
