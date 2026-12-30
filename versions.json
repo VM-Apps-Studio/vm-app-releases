@@ -61,11 +61,11 @@
     "releaseNotes": "Update vm-downloader: build-apk.yml, build.gradle.kts"
   },
   "vm-stream": {
-    "versionCode": 93,
-    "versionName": "2.46.1",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.46.1/vm-stream-v2.46.1.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.46.1/vm-stream-v2.46.1.apk",
-    "releaseNotes": "Update vm-stream: build.gradle.kts, PlaybackService.kt"
+    "versionCode": 94,
+    "versionName": "2.46.2",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.46.2/vm-stream-v2.46.2.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-stream-v2.46.2/vm-stream-v2.46.2.apk",
+    "releaseNotes": "Update vm-stream: 5 files (build.gradle.kts, vm_ic_pause_balanced.xml, vm_ic_play_balanced.xml, +2 more)"
   },
   "vm-communication": {
     "versionName": "1.2.48",
