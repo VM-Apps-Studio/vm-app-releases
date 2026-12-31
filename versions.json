@@ -46,12 +46,12 @@
     "notes": "Update vm-doc-scanner: build.gradle.kts, PageViewerScreen.kt"
   },
   "vm-utilities": {
-    "versionCode": 103,
-    "versionName": "3.10.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v3.10.0/vm-utilities-v3.10.0.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v3.10.0/vm-utilities-v3.10.0.apk",
-    "releaseNotes": "VM Utilities v3.10.0: general improvements, polish, and bug fixes.",
-    "updatedAt": "2026-12-28T02:27:20Z"
+    "versionCode": 106,
+    "versionName": "3.12.1",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v3.12.1/vm-utilities-v3.12.1.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-utilities-v3.12.1/vm-utilities-v3.12.1.apk",
+    "releaseNotes": "VM Utilities v3.12.1: general improvements, polish, and bug fixes.",
+    "updatedAt": "2026-12-31T22:38:18Z"
   },
   "vm-downloader": {
     "versionCode": 54,
