@@ -1,9 +1,9 @@
 {
   "vm-file-explorer": {
-    "versionCode": 151,
-    "versionName": "2.81.0",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.81.0/vm-file-explorer-v2.81.0.apk",
-    "notes": "Update VM-File-Explorer: 8 files (build.gradle.kts, CanvasCollageDialog.kt, PhotoQuickEditDialog.kt, +5 more)"
+    "versionCode": 153,
+    "versionName": "2.81.2",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-file-explorer-v2.81.2/vm-file-explorer-v2.81.2.apk",
+    "notes": "Update VM-File-Explorer: build.gradle.kts, ExplorerScreen.kt"
   },
   "VM-Command-Keyboard": {
     "appKey": "VM-Command-Keyboard",
