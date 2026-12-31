@@ -68,10 +68,10 @@
     "releaseNotes": "Update vm-stream: build.gradle.kts, NewPipeEngine.kt"
   },
   "vm-communication": {
-    "versionName": "1.2.57",
-    "versionCode": 64,
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-communication-v1.2.57/vm-communication-v1.2.57.apk",
-    "notes": "VM Communication v1.2.57 (Build 64)"
+    "versionName": "1.2.59",
+    "versionCode": 66,
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-communication-v1.2.59/vm-communication-v1.2.59.apk",
+    "notes": "VM Communication v1.2.59 (Build 66)"
   },
   "vm-card-studio": {
     "versionName": "0.18.2",
