@@ -80,11 +80,11 @@
     "changelog": "General improvements, polish, and bug fixes."
   },
   "vm-timeline-notes": {
-    "versionCode": 50,
-    "versionName": "1.7.1",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-timeline-notes-v1.7.1-b50/VM-Timeline-Notes-v1.7.1.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-timeline-notes-v1.7.1-b50/VM-Timeline-Notes-v1.7.1.apk",
-    "releaseNotes": "Version 1.7.1 with improvements and stability fixes.",
-    "updatedAt": "2026-12-31T08:20:05Z"
+    "versionCode": 51,
+    "versionName": "1.8.0",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-timeline-notes-v1.8.0-b51/VM-Timeline-Notes-v1.8.0.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-timeline-notes-v1.8.0-b51/VM-Timeline-Notes-v1.8.0.apk",
+    "releaseNotes": "Version 1.8.0 with improvements and stability fixes.",
+    "updatedAt": "2026-12-31T10:33:19Z"
   }
 }
