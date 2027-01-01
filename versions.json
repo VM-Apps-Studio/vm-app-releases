@@ -14,13 +14,13 @@
     "updatedAt": "2026-12-18T14:17:12Z"
   },
   "VMDocSpace": {
-    "versionCode": 109,
-    "versionName": "0.9.11",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.11-b109/VMDocSpace-v0.9.11-b109.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.11-b109/VMDocSpace-v0.9.11-b109.apk",
-    "releaseNotes": "Update VMDocSpace: 5 files (index.html, package.json, i18n.js, +2 more)\n\nChanges: 5 modified (01-01-2027 02:52 PM)\n\nM  index.html\nM  package.json\nM  src/i18n.js\nM  src/main.js\nM  src/styles/main.css",
-    "notes": "Update VMDocSpace: 5 files (index.html, package.json, i18n.js, +2 more)\n\nChanges: 5 modified (01-01-2027 02:52 PM)\n\nM  index.html\nM  package.json\nM  src/i18n.js\nM  src/main.js\nM  src/styles/main.css",
-    "updatedAt": "2027-01-01T09:24:12Z"
+    "versionCode": 110,
+    "versionName": "0.9.12",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.12-b110/VMDocSpace-v0.9.12-b110.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.12-b110/VMDocSpace-v0.9.12-b110.apk",
+    "releaseNotes": "Update VMDocSpace: 6 files (package.json, i18n.js, main.js, +3 more)\n\nChanges: 6 modified (01-01-2027 03:07 PM)\n\nM  package.json\nM  src/i18n.js\nM  src/main.js\nM  src/pinch.js\nM  src/styles/main.css\nM  src/viewers/pdf.js",
+    "notes": "Update VMDocSpace: 6 files (package.json, i18n.js, main.js, +3 more)\n\nChanges: 6 modified (01-01-2027 03:07 PM)\n\nM  package.json\nM  src/i18n.js\nM  src/main.js\nM  src/pinch.js\nM  src/styles/main.css\nM  src/viewers/pdf.js",
+    "updatedAt": "2027-01-01T09:38:47Z"
   },
   "vm-smart-notes": {
     "versionCode": 7,
