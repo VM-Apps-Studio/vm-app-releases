@@ -14,11 +14,13 @@
     "updatedAt": "2026-12-18T14:17:12Z"
   },
   "VMDocSpace": {
-    "versionCode": 105,
-    "versionName": "0.9.7",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.7-b105/VMDocSpace-v0.9.7-b105.apk",
-    "notes": "Bug fixes and improvements",
-    "updatedAt": "2027-01-01T08:06:08Z"
+    "versionCode": 106,
+    "versionName": "0.9.8",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.8-b106/VMDocSpace-v0.9.8-b106.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.8-b106/VMDocSpace-v0.9.8-b106.apk",
+    "releaseNotes": "Update VMDocSpace: 5 files (android.yml, publish-release.yml, AppUpdateChecker.java, +2 more)\n\nChanges: 5 modified (01-01-2027 02:31 PM)\n\nM  .github/workflows/android.yml\nM  .github/workflows/publish-release.yml\nM  android-native/AppUpdateChecker.java\nM  package.json\nM  src/main.js",
+    "notes": "Update VMDocSpace: 5 files (android.yml, publish-release.yml, AppUpdateChecker.java, +2 more)\n\nChanges: 5 modified (01-01-2027 02:31 PM)\n\nM  .github/workflows/android.yml\nM  .github/workflows/publish-release.yml\nM  android-native/AppUpdateChecker.java\nM  package.json\nM  src/main.js",
+    "updatedAt": "2027-01-01T09:02:38Z"
   },
   "vm-smart-notes": {
     "versionCode": 7,
