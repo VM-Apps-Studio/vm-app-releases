@@ -14,13 +14,13 @@
     "updatedAt": "2026-12-18T14:17:12Z"
   },
   "VMDocSpace": {
-    "versionCode": 114,
-    "versionName": "0.9.17",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.17-b114/VMDocSpace-v0.9.17-b114.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.17-b114/VMDocSpace-v0.9.17-b114.apk",
-    "releaseNotes": "Update VMDocSpace: 9 files (dependabot.yml, android.yml, auto-update.yml, +6 more)\n\nChanges: 3 modified, 6 added (01-01-2027 05:26 PM)\n\nA  github/dependabot.yml\nA  github/workflows/android.yml\nA  github/workflows/auto-update.yml\nA  github/workflows/pages.yml\nA  github/workflows/publish-release.yml\nA  gitignore\nM  package.json\nM  src/main.js\nM  src/ui.js",
-    "notes": "Update VMDocSpace: 9 files (dependabot.yml, android.yml, auto-update.yml, +6 more)\n\nChanges: 3 modified, 6 added (01-01-2027 05:26 PM)\n\nA  github/dependabot.yml\nA  github/workflows/android.yml\nA  github/workflows/auto-update.yml\nA  github/workflows/pages.yml\nA  github/workflows/publish-release.yml\nA  gitignore\nM  package.json\nM  src/main.js\nM  src/ui.js",
-    "updatedAt": "2027-01-01T11:57:45Z"
+    "versionCode": 115,
+    "versionName": "0.9.18",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.18-b115/VMDocSpace-v0.9.18-b115.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.18-b115/VMDocSpace-v0.9.18-b115.apk",
+    "releaseNotes": "Update VMDocSpace: package.json, patch-android.mjs, main.js\n\nChanges: 3 modified (01-01-2027 05:33 PM)\n\nM  package.json\nM  scripts/patch-android.mjs\nM  src/main.js",
+    "notes": "Update VMDocSpace: package.json, patch-android.mjs, main.js\n\nChanges: 3 modified (01-01-2027 05:33 PM)\n\nM  package.json\nM  scripts/patch-android.mjs\nM  src/main.js",
+    "updatedAt": "2027-01-01T12:04:43Z"
   },
   "vm-smart-notes": {
     "versionCode": 7,
