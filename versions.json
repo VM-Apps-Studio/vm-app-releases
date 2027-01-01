@@ -14,13 +14,13 @@
     "updatedAt": "2026-12-18T14:17:12Z"
   },
   "VMDocSpace": {
-    "versionCode": 113,
-    "versionName": "0.9.16",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.16-b113/VMDocSpace-v0.9.16-b113.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.16-b113/VMDocSpace-v0.9.16-b113.apk",
-    "releaseNotes": "Update VMDocSpace: 6 files (index.html, package.json, i18n.js, +3 more)\n\nChanges: 6 modified (01-01-2027 04:38 PM)\n\nM  index.html\nM  package.json\nM  src/i18n.js\nM  src/main.js\nM  src/pinch.js\nM  src/styles/main.css",
-    "notes": "Update VMDocSpace: 6 files (index.html, package.json, i18n.js, +3 more)\n\nChanges: 6 modified (01-01-2027 04:38 PM)\n\nM  index.html\nM  package.json\nM  src/i18n.js\nM  src/main.js\nM  src/pinch.js\nM  src/styles/main.css",
-    "updatedAt": "2027-01-01T11:10:02Z"
+    "versionCode": 114,
+    "versionName": "0.9.17",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.17-b114/VMDocSpace-v0.9.17-b114.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.17-b114/VMDocSpace-v0.9.17-b114.apk",
+    "releaseNotes": "Update VMDocSpace: 9 files (dependabot.yml, android.yml, auto-update.yml, +6 more)\n\nChanges: 3 modified, 6 added (01-01-2027 05:26 PM)\n\nA  github/dependabot.yml\nA  github/workflows/android.yml\nA  github/workflows/auto-update.yml\nA  github/workflows/pages.yml\nA  github/workflows/publish-release.yml\nA  gitignore\nM  package.json\nM  src/main.js\nM  src/ui.js",
+    "notes": "Update VMDocSpace: 9 files (dependabot.yml, android.yml, auto-update.yml, +6 more)\n\nChanges: 3 modified, 6 added (01-01-2027 05:26 PM)\n\nA  github/dependabot.yml\nA  github/workflows/android.yml\nA  github/workflows/auto-update.yml\nA  github/workflows/pages.yml\nA  github/workflows/publish-release.yml\nA  gitignore\nM  package.json\nM  src/main.js\nM  src/ui.js",
+    "updatedAt": "2027-01-01T11:57:45Z"
   },
   "vm-smart-notes": {
     "versionCode": 7,
