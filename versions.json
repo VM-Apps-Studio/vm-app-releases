@@ -14,11 +14,11 @@
     "updatedAt": "2026-12-18T14:17:12Z"
   },
   "VMDocSpace": {
-    "versionCode": 104,
+    "versionCode": 105,
     "versionName": "0.9.7",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.7-b104/VMDocSpace-v0.9.7-b104.apk",
-    "notes": "Update VMDocSpace: package.json, patch-android.mjs, main.js\n\nChanges: 3 modified (01-01-2027 01:08 PM)\n\nM  package.json\nM  scripts/patch-android.mjs\nM  src/main.js",
-    "updatedAt": "2027-01-01T07:40:07Z"
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.7-b105/VMDocSpace-v0.9.7-b105.apk",
+    "notes": "Bug fixes and improvements",
+    "updatedAt": "2027-01-01T08:06:08Z"
   },
   "vm-smart-notes": {
     "versionCode": 7,
