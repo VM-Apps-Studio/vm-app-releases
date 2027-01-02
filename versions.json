@@ -89,5 +89,13 @@
     "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/vm-timeline-notes-v1.9.6-b60/VM-Timeline-Notes-v1.9.6.apk",
     "releaseNotes": "Version 1.9.6 with improvements and stability fixes.",
     "updatedAt": "2027-01-01T14:47:45Z"
+  },
+  "vm-pdf-toolkit": {
+    "versionName": "1.5.0",
+    "versionCode": 6,
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-pdf-toolkit/releases/download/v1.5.0/vm-pdf-toolkit-v1.5.0-b6.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-pdf-toolkit/releases/download/v1.5.0/vm-pdf-toolkit-v1.5.0-b6.apk",
+    "notes": "Bug fixes and stability improvements.",
+    "updatedAt": "2027-01-02T13:05:16Z"
   }
 }
