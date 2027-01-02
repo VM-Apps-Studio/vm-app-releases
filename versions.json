@@ -14,13 +14,13 @@
     "updatedAt": "2026-12-18T14:17:12Z"
   },
   "VMDocSpace": {
-    "versionCode": 118,
-    "versionName": "0.9.21",
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.21-b118/VMDocSpace-v0.9.21-b118.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.21-b118/VMDocSpace-v0.9.21-b118.apk",
-    "releaseNotes": "Update VMDocSpace: 4 files (index.html, package.json, main.js, +1 more)\n\nChanges: 4 modified (02-01-2027 07:08 AM)\n\nM  index.html\nM  package.json\nM  src/main.js\nM  src/styles/main.css",
-    "notes": "Update VMDocSpace: 4 files (index.html, package.json, main.js, +1 more)\n\nChanges: 4 modified (02-01-2027 07:08 AM)\n\nM  index.html\nM  package.json\nM  src/main.js\nM  src/styles/main.css",
-    "updatedAt": "2027-01-02T01:40:03Z"
+    "versionCode": 119,
+    "versionName": "0.9.22",
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.22-b119/VMDocSpace-v0.9.22-b119.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-app-releases/releases/download/VMDocSpace-v0.9.22-b119/VMDocSpace-v0.9.22-b119.apk",
+    "releaseNotes": "Update VMDocSpace: 5 files (index.html, package.json, main.js, +2 more)\n\nChanges: 5 modified (02-01-2027 07:20 AM)\n\nM  index.html\nM  package.json\nM  src/main.js\nM  src/styles/main.css\nM  src/utils.js",
+    "notes": "Update VMDocSpace: 5 files (index.html, package.json, main.js, +2 more)\n\nChanges: 5 modified (02-01-2027 07:20 AM)\n\nM  index.html\nM  package.json\nM  src/main.js\nM  src/styles/main.css\nM  src/utils.js",
+    "updatedAt": "2027-01-02T01:51:38Z"
   },
   "vm-smart-notes": {
     "versionCode": 7,
