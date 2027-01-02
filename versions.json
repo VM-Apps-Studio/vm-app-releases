@@ -91,11 +91,11 @@
     "updatedAt": "2027-01-01T14:47:45Z"
   },
   "vm-pdf-toolkit": {
-    "versionName": "1.9.0",
-    "versionCode": 11,
-    "apkUrl": "https://github.com/VM-Apps-Studio/vm-pdf-toolkit/releases/download/v1.9.0/vm-pdf-toolkit-v1.9.0-b11.apk",
-    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-pdf-toolkit/releases/download/v1.9.0/vm-pdf-toolkit-v1.9.0-b11.apk",
+    "versionName": "2.0.0",
+    "versionCode": 12,
+    "apkUrl": "https://github.com/VM-Apps-Studio/vm-pdf-toolkit/releases/download/v2.0.0/vm-pdf-toolkit-v2.0.0-b12.apk",
+    "downloadUrl": "https://github.com/VM-Apps-Studio/vm-pdf-toolkit/releases/download/v2.0.0/vm-pdf-toolkit-v2.0.0-b12.apk",
     "notes": "Bug fixes and stability improvements.",
-    "updatedAt": "2027-01-02T14:49:41Z"
+    "updatedAt": "2027-01-02T18:01:46Z"
   }
 }
